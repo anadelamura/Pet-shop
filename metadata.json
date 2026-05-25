@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Pet Shop",
+  "description": "Gerenciador completo de pet shop com cadastro de clientes, controle de animais (cães e gatos), histórico de vacinação, agendamento de banho e tosa, dashboard de relatórios e integração com Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
